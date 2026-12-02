@@ -5,5 +5,6 @@
 <body>
     <h1>Yoow this is a Web CI  Version<br> <2/br> hehehe</h1>
     <p>Deployed via DevOps Continuous Integration Pipeline.</p>
+    <p>yooooooow this is update for the 2 dec 2026</p>
 </body>
 </html>
